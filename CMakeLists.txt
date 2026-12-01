@@ -10,13 +10,13 @@ include(cmake/get_cpm.cmake)
 if(PROJECT_IS_TOP_LEVEL)
     cpmaddpackage("gh:intel/cicd-repo-infrastructure#dev")
 else()
-    cpmaddpackage("gh:intel/cicd-repo-infrastructure#3e2bef0")
+    cpmaddpackage("gh:intel/cicd-repo-infrastructure#6021593")
 endif()
 
-add_versioned_package("gh:boostorg/mp11#boost-1.83.0")
-add_versioned_package("gh:intel/cpp-baremetal-concurrency#536bdd7")
-add_versioned_package("gh:intel/cpp-std-extensions#279e430")
-add_versioned_package("gh:intel/cpp-baremetal-senders-and-receivers#cff72f6")
+add_versioned_package(URI "gh:boostorg/mp11#boost-1.83.0" TARGET boost_mp11)
+add_versioned_package("gh:intel/cpp-baremetal-concurrency#77be791")
+add_versioned_package("gh:intel/cpp-std-extensions#d6e517f")
+add_versioned_package("gh:intel/cpp-baremetal-senders-and-receivers#85223dd")
 
 find_package(Python3 COMPONENTS Interpreter)
 
